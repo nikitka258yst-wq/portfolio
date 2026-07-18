@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Имя Фамилия — Communication Designer</title>
+
+<!-- Шрифты: заголовки — Space Grotesk, текст — Inter, метки/подписи — IBM Plex Mono -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,240;1,14..32,240&display=swap" rel="stylesheet" rel="stylesheet" rel="stylesheet" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ============ ШАПКА / НАВИГАЦИЯ ============ -->
+<header class="site-header">
+  <a href="#top" class="logo">somenik</a>
+  <nav class="nav-tags" aria-label="Фильтр проектов">
+<button class="tag active" data-filter="all">all</button>
+<button class="tag" data-filter="branding">branding</button>
+<button class="tag" data-filter="editorial">editorial design</button>
+<button class="tag" data-filter="product">physical product design</button>
+<button class="tag" data-filter="other">other</button>
+  </nav>
+  <a href="#contact" class="btn-contact">contact me</a>
+</header>
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="top">
+  <div class="hero-text">
+    <h1 class="hero-title">
+      nikita ustyugov<br>somenik
+    </h1>
+    <p class="hero-role">communication designer and multidisciplinary creative worker  branding ' editorial ' 3D ' product design</p>
+  </div>
+
+  <img src="images/IMG_2817 — копия.jpg" alt="Nikita Ustyugov" class="hero-photo">
+</section>
+
+<!-- ============ ОБО МНЕ ============ -->
+<section class="about" id="about">
+  <div class="about-text">
+    <h2>expirience</h2>
+    <p>i'm currently in my fourth and final year at the HSE art&design school, majoring in communication design with a focus on branding. i started working in design a year before university, so i’ve been developing my practice for around four years. i had no formal art education or prior experience before that, making my journey entirely self-driven. throughout my studies, i’ve explored a wide range of design disciplines, which has shaped me into a multidisciplinary designer with a broad skill set. over the past year, i worked as the lead designer at SABAKU, where i gained extensive hands-on experience across multiple areas of design. my responsibilities ranged from creating print materials and developing visual assets for advertising campaigns to leading the brand’s complete rebranding and defining the creative direction for its relaunch. since april 2026, i’ve also been working as a designer and social media manager at PODNEBESNSAYA, a china-based sourcing agency, where i continue to expand my experience across branding, digital content, and visual communication. my portfolio brings together both professional and academic projects, reflecting my curiosity, versatility, and commitment to thoughtful design. i’m always open to new collaborations and creative opportunities.</p>
+  </div>
+  <ul class="skills">
+    <li>hse art&design school'23-27</li>
+    <li>SABAKU brand 09.25-06.26</li>
+    <li>PODNEBESNSAYA sourcing agency 03.26-present</li>
+    <li>strong practical background from academic work and real client projects</li>
+  </ul>
+</section>
+
+<!-- ============ ГАЛЕРЕЯ ПРОЕКТОВ ============ -->
+<!--
+  ЧТОБЫ ДОБАВИТЬ СВОЙ ПРОЕКT:
+  1. Скопируйте один <article class="card"> целиком
+  2. Замените картинку: <img src="images/ВАШ-ФАЙЛ.jpg" ...>
+  3. Замените текст: название, клиента, роль, год
+  4. В data-category укажите одну из: branding / graphic / 3d / app
+-->
+<section class="grid" id="work">
+
+<article class="card" data-category="editorial">
+  <a href="projects/project-1.html" class="card-link">
+    <div class="card-media">
+      <img src="images/28-29.jpg" alt="Название проекта — превью">
+    </div>
+    <div class="card-meta">
+      <h2 class="card-title">design concept for the newspaper "bez сeremony"</h2>
+      <p class="card-client">project as part of university studies</p>
+      <p class="card-spec">editorial design</p>
+    </div>
+  </a>
+</article>
+
+  <article class="card" data-category="other">
+    <div class="card-media">
+      <img src="images/авиаторы 2.png" alt="Название проекта — превью">
+    </div>
+    <div class="card-meta">
+      <h2 class="card-title">houses on legs: utopia</h2>
+      <p class="card-client">project as part of university studies</p>
+      <p class="card-spec">photographer / creator</p>
+    </div>
+  </article>
+
+  <article class="card" data-category="branding">
+    <div class="card-media">
+      <img src="images/358 based bg.jpg" alt="Название проекта — превью">
+    </div>
+    <div class="card-meta">
+      <h2 class="card-title">3 - 5 - 8 . SABAKU rebranding</h2>
+      <p class="card-client">for SABAKU brand. 2026</p>
+      <p class="card-spec">creative director & brand designer</p>
+    </div>
+  </article>
+
+ <article class="card" data-category="other">
+    <div class="card-media">
+      <img src="images/sabaku base bg.jpg" alt="Название проекта — превью">
+    </div>
+    <div class="card-meta">
+      <h2 class="card-title">SABAKU</h2>
+      <p class="card-client">everything i've ever done for the young clothing brand</p>
+      <p class="card-spec">lead designer</p>
+    </div>
+  </article>
+
+  <article class="card" data-category="product">
+    <div class="card-media">
+      <img src="images/dune.png" alt="Название проекта — превью">
+    </div>
+    <div class="card-meta">
+      <h2 class="card-title">dune</h2>
+      <p class="card-client">project as part of university studies</p>
+      <p class="card-spec">physical product designer</p>
+    </div>
+  </article>
+
+  <article class="card" data-category="other">
+    <div class="card-media">
+      <img src="images/space.png" alt="Название проекта — превью">
+    </div>
+    <div class="card-meta">
+      <h2 class="card-title">interior study. blender</h2>
+      <p class="card-client">project as part of university studies</p>
+      <p class="card-spec">3d designer</p>
+    </div>
+  </article>
+
+  <article class="card" data-category="other">
+    <div class="card-media">
+      <img src="images/petri.png" alt="Название проекта — превью">
+    </div>
+    <div class="card-meta">
+      <h2 class="card-title">petri font</h2>
+      <p class="card-client">project as part of university studies</p>
+      <p class="card-spec">font designer</p>
+    </div>
+  </article>
+
+<article class="card" data-category="editorial">
+    <div class="card-media">
+      <img src="images/milk2.png" alt="Название проекта — превью">
+    </div>
+    <div class="card-meta">
+      <h2 class="card-title">development of milk packaging. book.</h2>
+      <p class="card-client">project as part of university studies</p>
+      <p class="card-spec">editorial designer</p>
+    </div>
+  </article>
+
+  <article class="card" data-category="branding">
+    <div class="card-media">
+      <img src="images/поднебесная.jpg" alt="Название проекта — превью">
+    </div>
+    <div class="card-meta">
+      <h2 class="card-title">podnebesnaya</h2>
+      <p class="card-client">works for chinese sourcing agency</p>
+      <p class="card-spec">lead designer</p>
+    </div>
+  </article>
+
+ <article class="card" data-category="editorial">
+    <div class="card-media">
+      <img src="images/2.jpg" alt="Название проекта — превью">
+    </div>
+    <div class="card-meta">
+      <h2 class="card-title">posters inspired by click clack symphony</h2>
+      <p class="card-client">project as part of university studies</p>
+      <p class="card-spec">designer</p>
+    </div>
+  </article>
+
+  <article class="card" data-category="product">
+    <div class="card-media">
+      <img src="images/облока.png" alt="Название проекта — превью">
+    </div>
+    <div class="card-meta">
+      <h2 class="card-title">a collection of beds for a furniture brand</h2>
+      <p class="card-client">project as part of university studies</p>
+      <p class="card-spec">physical product designer</p>
+    </div>
+  </article>
+
+<article class="card" data-category="branding">
+    <div class="card-media">
+      <img src="images/poprishe.PNG" alt="Название проекта — превью">
+    </div>
+    <div class="card-meta">
+      <h2 class="card-title">poprishe</h2>
+      <p class="card-client">project as part of university studies</p>
+      <p class="card-spec">designer</p>
+    </div>
+  </article>
+
+<article class="card" data-category="editorial">
+    <div class="card-media">
+      <img src="images/schiaparelli.png" alt="Название проекта — превью">
+    </div>
+    <div class="card-meta">
+      <h2 class="card-title">schiaparelli calendar</h2>
+      <p class="card-client">project as part of university studies</p>
+      <p class="card-spec">editorial designer</p>
+    </div>
+  </article>
+
+<article class="card" data-category="branding">
+    <div class="card-media">
+      <img src="images/bra art fest.png" alt="Название проекта — превью">
+    </div>
+    <div class="card-meta">
+      <h2 class="card-title">bra art fest</h2>
+      <p class="card-client">project as part of university studies</p>
+      <p class="card-spec">lead designer</p>
+    </div>
+  </article>
+
+<article class="card" data-category="editorial">
+    <div class="card-media">
+      <img src="images/basics of typography.png" alt="Название проекта — превью">
+    </div>
+    <div class="card-meta">
+      <h2 class="card-title">basics of typography</h2>
+      <p class="card-client">project as part of university studies</p>
+      <p class="card-spec">editorial designer</p>
+    </div>
+  </article>
+
+<article class="card" data-category="editorial">
+    <div class="card-media">
+      <img src="images/raye vinyl.png" alt="Название проекта — превью">
+    </div>
+    <div class="card-meta">
+      <h2 class="card-title">vinyl record cover inspired by GENESIS by RAYE</h2>
+      <p class="card-client">project as part of university studies</p>
+      <p class="card-spec">editorial designer</p>
+    </div>
+  </article>
+
+<article class="card" data-category="other">
+    <div class="card-media">
+      <img src="images/heaven.png" alt="Название проекта — превью">
+    </div>
+    <div class="card-meta">
+      <h2 class="card-title">heaven. conceptual ambient album</h2>
+      <p class="card-client">project as part of university studies</p>
+      <p class="card-spec">sound art designer</p>
+    </div>
+  </article>
+
+<article class="card" data-category="other">
+    <div class="card-media">
+      <img src="images/kurazh.png" alt="Название проекта — превью">
+    </div>
+    <div class="card-meta">
+      <h2 class="card-title">kurazh. industrial app</h2>
+      <p class="card-client">project as part of university studies</p>
+      <p class="card-spec">UX/UI designer</p>
+    </div>
+  </article>
+
+<article class="card" data-category="branding">
+    <div class="card-media">
+      <img src="images/khwathai.png" alt="Название проекта — превью">
+    </div>
+    <div class="card-meta">
+      <h2 class="card-title">khwathai</h2>
+      <p class="card-client">project as part of university studies</p>
+      <p class="card-spec">lead designer</p>
+    </div>
+  </article>
+
+<article class="card" data-category="product">
+    <div class="card-media">
+      <img src="images/lilies.jpg" alt="Название проекта — превью">
+    </div>
+    <div class="card-meta">
+      <h2 class="card-title">water lilies box</h2>
+      <p class="card-client">project as part of university studies</p>
+      <p class="card-spec">physical product designer</p>
+    </div>
+  </article>
+
+<article class="card" data-category="product">
+    <div class="card-media">
+      <img src="images/toy.png" alt="Название проекта — превью">
+    </div>
+    <div class="card-meta">
+      <h2 class="card-title">a toy for colorblind children</h2>
+      <p class="card-client">project as part of university studies</p>
+      <p class="card-spec">physical product designer</p>
+    </div>
+  </article>
+
+<article class="card" data-category="other">
+    <div class="card-media">
+      <img src="images/gabbana.png" alt="Название проекта — превью">
+    </div>
+    <div class="card-meta">
+      <h2 class="card-title">dolce & gabbana showcase</h2>
+      <p class="card-client">project as part of university studies</p>
+      <p class="card-spec">3d designer</p>
+    </div>
+  </article>
+
+</section>
+
+<!-- ============ КОНТАКТЫ ============ -->
+<footer class="contact" id="contact">
+  <h2>pls contact me!!!!</h2>
+  <a class="email-link" href="mailto:your@email.com">ssomenik@gmail.com</a>
+  <div class="socials">
+  <a href="https://www.behance.net/somenik" target="_blank">behance</a>
+  <a href="https://t.me/somenik" target="_blank">telegram</a>
+  <a href="https://www.linkedin.com/in/nikita-ustyugov-641127367?utm_source=share_via&utm_content=profile&utm_medium=member_ios" target="_blank">linkedIn</a>
+</div>
+  <p class="footer-note">© 2026 nikita somenik</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

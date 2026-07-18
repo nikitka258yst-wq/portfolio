@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">
+  <rect width="800" height="600" fill="#F1F0FF"/>
+  <line x1="0" y1="0" x2="800" y2="600" stroke="#E4E3DE" stroke-width="2"/>
+  <line x1="800" y1="0" x2="0" y2="600" stroke="#E4E3DE" stroke-width="2"/>
+  <text x="400" y="310" font-family="monospace" font-size="20" fill="#8A8A85" text-anchor="middle">ЗАМЕНИТЕ НА СВОЁ ИЗОБРАЖЕНИЕ</text>
+  <text x="400" y="335" font-family="monospace" font-size="13" fill="#8A8A85" text-anchor="middle">images/ваш-файл.jpg</text>
+</svg>
