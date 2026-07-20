@@ -181,8 +181,6 @@
 @media (max-width: 720px) {
   .project-split {
     grid-template-columns: 1fr;
-    min-height: 100vh;
-    scroll-snap-align: start;
   }
   .project-split-media,
   .project-split--reverse .project-split-media { order: 1; }
@@ -194,9 +192,7 @@
     justify-content: center;
     padding: 6vh 32px;
   }
-  .project-split-media img { height: 55vh; }
-
-  html { scroll-snap-type: y mandatory; }
+  .project-split-media img { height: 60vh; }
 }
 
 .project-split-full {
@@ -212,7 +208,9 @@
 
 @media (max-width: 720px) {
   .project-split-full {
-    min-height: 100vh;
-    scroll-snap-align: start;
+    min-height: auto;
+  }
+  .project-split-full img {
+    height: 60vh;
   }
 }

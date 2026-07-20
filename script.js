@@ -32,3 +32,14 @@ window.addEventListener('DOMContentLoaded', () => {
     applyFilter(hash);
   }
 });
+
+// Автоматически подстраивает отступ под реальную высоту шапки
+// (на телефоне шапка выше — категории переносятся в несколько строк)
+function setHeaderOffset() {
+  const header = document.querySelector('.site-header');
+  if (header) {
+    document.documentElement.style.setProperty('--header-h', header.offsetHeight + 'px');
+  }
+}
+window.addEventListener('load', setHeaderOffset);
+window.addEventListener('resize', setHeaderOffset);
