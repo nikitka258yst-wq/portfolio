@@ -1,4 +1,20 @@
 /* ===========================================================
+   ШРИФТ SWITZER — файлы лежат в папке fonts/ рядом с этим css.
+   Диапазон font-weight: 100 900 означает "любой запрошенный вес
+   (в т.ч. bold у заголовков) рисовать этим же файлом" — так не
+   будет фальшивого/некрасивого браузерного bold, раз у нас пока
+   только Light-начертание.
+   =========================================================== */
+@font-face {
+  font-family: 'Switzer';
+  src: url('fonts/Switzer-Light.woff2') format('woff2'),
+       url('fonts/Switzer-Light.woff') format('woff');
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* ===========================================================
    ДИЗАЙН-ТОКЕНЫ — меняйте цвета и шрифты здесь, они применятся
    по всему сайту автоматически
    =========================================================== */
@@ -10,9 +26,9 @@
   --muted:   #8A8A85;
   --line:    #E4E3DE;
 
-  --font-display: 'Space Grotesk', sans-serif;
-  --font-body:    'Inter', sans-serif;
-  --font-mono:    'Inter', sans-serif;
+  --font-display: 'Switzer', sans-serif;
+  --font-body:    'Switzer', sans-serif;
+  --font-mono:    'Switzer', sans-serif;
 }
 
 * { box-sizing: border-box; margin: 0; padding: 0; }
