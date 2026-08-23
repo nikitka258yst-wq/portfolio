@@ -353,3 +353,7 @@ img {
 .hero-nav .nav-tags {
   justify-content: center;
 }
+
+#contact {
+  scroll-margin-top: 20px;
+}
