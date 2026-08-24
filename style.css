@@ -35,6 +35,11 @@
 
 html { scroll-behavior: smooth; }
 
+html, body {
+  overflow-x: hidden;
+  width: 100%;
+}
+
 body {
   background: var(--bg);
   color: var(--ink);
@@ -336,8 +341,9 @@ img {
   width: 100%;
   height: 100%;
   object-fit: cover;
+  object-position: left center;
   z-index: 0;
-  display: block;   /* добавить, если не было */
+  display: block;
 }
 
 .hero-nav {

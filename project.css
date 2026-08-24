@@ -214,3 +214,13 @@
     height: 60vh;
   }
 }
+
+@media (max-width: 720px) {
+  .project-hero-img,
+  .project-split-media img,
+  .project-split-media video,
+  .project-split-full img {
+    object-fit: contain;
+    background: var(--bg);
+  }
+}
